@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ber Lima - NeonManifest
 
-<!--
-**NeonManifest/NeonManifest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Ber's GitHub stats](https://github-readme-stats.vercel.app/api?username=NeonManifest&show_icons=true&theme=radical)
 
-Here are some ideas to get you started:
+Welcome to my main GitHub profile!  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Identity
+I use three accounts depending on context:
+- **[NeonManifest](https://github.com/NeonManifest)** - General open source, personal projects, and experimental ideas.
+- **[MauveMagician](https://github.com/MauveMagician)** - Art, game jams, alternate persona often linked to creative side quests.
+- **[prof-ber](https://github.com/prof-ber)** - Dedicated to teaching, educational materials, CTFs, and student learning resources.
+
+## 🔥 Content
+Across all three accounts, find code and creative work reflecting:
+- Game prototyping and jam entries
+- Security training servers and educational challenges (CTFs)
+- Workshops and coding exercises for students
+- Strange stuff to put on github like an unfinished TTRPG System

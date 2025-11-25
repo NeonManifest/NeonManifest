@@ -1,7 +1,5 @@
 # Ber Lima - NeonManifest
 
-![Ber's GitHub stats](https://github-readme-stats.vercel.app/api?username=NeonManifest&show_icons=true&theme=radical)
-
 Welcome to my main GitHub profile!  
 
 ## 🛠️ Identity
